@@ -1,0 +1,30 @@
+{
+  "name": "me-md",
+  "version": "0.1.0",
+  "description": "Build a comprehensive ME.MD profile that captures who you are and how you decide. Reads your CliftonStrengths report (if you have one) or runs a structured interview, then triangulates against your real prompt history across Claude Code, Codex, and OpenCode. Output is a machine-readable profile designed to be loaded into every AI session via @~/ME.MD.",
+  "author": {
+    "name": "Mehran Mozaffari",
+    "email": "mehran.mozaffari@gmail.com",
+    "url": "https://github.com/imehr"
+  },
+  "homepage": "https://github.com/imehr/me-md",
+  "repository": "https://github.com/imehr/me-md.git",
+  "license": "MIT",
+  "keywords": [
+    "personal-profile",
+    "personality",
+    "cliftonstrengths",
+    "user-context",
+    "self-description",
+    "me-md",
+    "agent-md",
+    "claude-md",
+    "interview",
+    "log-analysis",
+    "prompt-analysis",
+    "decision-style",
+    "working-style",
+    "ai-collaboration",
+    "context-engineering"
+  ]
+}
